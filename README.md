@@ -1,1 +1,0 @@
-# -aj-trading-pro
